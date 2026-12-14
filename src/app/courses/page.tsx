@@ -449,11 +449,11 @@ export default function CoursesPage() {
                     {/* Glow behind certificate */}
                     <div className="absolute inset-0 bg-gradient-to-br from-cyan-500/20 via-violet-500/10 to-yellow-500/20 blur-3xl rounded-2xl" />
                     <div className="relative rounded-2xl overflow-hidden shadow-2xl shadow-black/60 border border-white/10 ring-2 ring-yellow-400/20">
-                      <img
+                      {/* <img
                         src="https://i.ibb.co/pDKh2LR/Modern-Vintage-Certificate-of-Achievement.png"
                         alt="IIAS Certificate of Completion"
                         className="w-full h-auto object-cover"
-                      />
+                      /> */}
                       {/* Shine overlay */}
                       <div className="absolute inset-0 bg-gradient-to-br from-white/10 via-transparent to-transparent pointer-events-none" />
                     </div>
