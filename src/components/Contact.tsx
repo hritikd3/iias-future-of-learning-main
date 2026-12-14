@@ -112,7 +112,7 @@ export function Contact() {
 
             <div className="space-y-6">
               <motion.a
-                href="tel:+918109531055"
+                href=""
                 initial={{ opacity: 0, x: -20 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.5, delay: 0.2 }}
@@ -123,7 +123,7 @@ export function Contact() {
                 </div>
                 <div>
                   <p className="text-xs text-muted-foreground uppercase tracking-widest">Call Us</p>
-                  <span className="text-lg font-bold">+91 81095 31055</span>
+                  {/* <span className="text-lg font-bold">+91 81095 31055</span> */}
                 </div>
               </motion.a>
 
@@ -223,7 +223,7 @@ export function Contact() {
                       maxLength={10}
                       value={formData.phone}
                       onChange={handleChange}
-                      placeholder="8109531055"
+                      // placeholder="8109531055"
                       className="bg-white/5 border-violet-500/20 h-12 rounded-xl focus:border-cyan-500/50 focus:ring-cyan-500/20"
                     />
                   </div>

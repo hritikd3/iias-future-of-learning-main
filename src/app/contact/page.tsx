@@ -12,8 +12,8 @@ const contactInfo = [
   {
     icon: <Phone className="w-6 h-6" />,
     title: "Call Us",
-    value: "+91 8109531055",
-    href: "tel:+918109531055",
+    value: "",
+    href: "",
     description: "Mon-Sat, 9AM-7PM"
   },
   {

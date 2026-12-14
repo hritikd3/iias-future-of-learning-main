@@ -89,7 +89,7 @@ export function Hero() {
                 <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" />
               </Button>
             </Link>
-            <a href="tel:+918109531055">
+            {/* <a href="tel:+918109531055">
               <Button
                 size="lg"
                 variant="outline"
@@ -98,7 +98,7 @@ export function Hero() {
                 <Phone size={20} className="mr-2" />
                 +91 81095 31055
               </Button>
-            </a>
+            </a> */}
           </motion.div>
 
           <div ref={statsRef} className="grid grid-cols-2 md:grid-cols-4 gap-4">

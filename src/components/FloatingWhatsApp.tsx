@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from 'framer-motion';
 import { X } from "lucide-react";
 
-const WHATSAPP_NUMBER = "918109531055";
+// const WHATSAPP_NUMBER = "918109531055";
 const WHATSAPP_MESSAGE = encodeURIComponent(
     "Hello! I'm interested in knowing more about IIAS courses. Can you help me?"
 );
@@ -29,7 +29,7 @@ export function FloatingWhatsApp() {
         return () => clearTimeout(timer);
     }, [hasShownOnce]);
 
-    const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${WHATSAPP_MESSAGE}`;
+    // const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${WHATSAPP_MESSAGE}`;
 
     return (
         // Positioned to sit just to the left of the ChatBot (right-6 + 14 = right-24)
@@ -77,7 +77,7 @@ export function FloatingWhatsApp() {
 
                         {/* CTA */}
                         <a
-                            href={whatsappUrl}
+                            // href={whatsappUrl}
                             target="_blank"
                             rel="noopener noreferrer"
                             onClick={() => setIsTooltipOpen(false)}

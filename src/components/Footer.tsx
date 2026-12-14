@@ -48,7 +48,7 @@ export function Footer() {
             <div className="space-y-4 text-sm text-muted-foreground">
               <a href="tel:+918109531055" className="flex items-center gap-3 hover:text-cyan-400 transition-colors">
                 <Phone size={16} className="text-violet-400" />
-                +91 8109531055
+                {/* +91 8109531055 */}
               </a>
               <a href="https://www.instagram.com/iias_officials/" target="_blank" className="flex items-center gap-3 hover:text-cyan-400 transition-colors">
                 <Instagram size={16} className="text-violet-400" />
@@ -60,7 +60,7 @@ export function Footer() {
               </a>
               <div className="flex items-center gap-3">
                 <MapPin size={16} className="text-violet-400" />
-                <span>Race Course Road, Indore</span>
+                {/* <span>Race Course Road, Indore</span> */}
               </div>
             </div>
         </div>
