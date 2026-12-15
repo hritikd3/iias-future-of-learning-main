@@ -4,7 +4,7 @@ import dynamic from "next/dynamic";
 import { Navbar } from "@/components/Navbar";
 import { Hero } from "@/components/Hero";
 import { Courses } from "@/components/Courses";
-import { Certifications } from "@/components/Certifications";
+// import { Certifications } from "@/components/Certifications";
 import { PlacementNetwork } from "@/components/PlacementNetwork";
 import { Testimonials } from "@/components/Testimonials";
 import { Contact } from "@/components/Contact";
@@ -29,7 +29,7 @@ export default function Home() {
       <Navbar />
       <Hero />
       <Courses />
-      <Certifications />
+      {/* <Certifications /> */}
       <PlacementNetwork />
       <Testimonials />
       <FAQ />

@@ -1,7 +1,7 @@
 "use client"
 
 import { motion } from 'framer-motion'
-import { Phone, Mail, Instagram, MapPin, Send, Clock, MessageCircle, CheckCircle2 } from "lucide-react"
+import { Mail, Instagram, Send, Clock, MessageCircle, CheckCircle2 } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
@@ -111,7 +111,7 @@ export function Contact() {
             </div>
 
             <div className="space-y-6">
-              <motion.a
+              {/* <motion.a
                 href=""
                 initial={{ opacity: 0, x: -20 }}
                 whileInView={{ opacity: 1, x: 0 }}
@@ -124,8 +124,8 @@ export function Contact() {
                 <div>
                   <p className="text-xs text-muted-foreground uppercase tracking-widest">Call Us</p>
                   {/* <span className="text-lg font-bold">+91 81095 31055</span> */}
-                </div>
-              </motion.a>
+                {/* </div>
+              </motion.a> */}
 
               <motion.a
                 href="https://www.instagram.com/iias_officials/"
@@ -144,7 +144,7 @@ export function Contact() {
                 </div>
               </motion.a>
 
-              <motion.div
+              {/* <motion.div
                 initial={{ opacity: 0, x: -20 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.5, delay: 0.4 }}
@@ -157,7 +157,7 @@ export function Contact() {
                   <p className="text-xs text-muted-foreground uppercase tracking-widest">Visit Us</p>
                   <p className="text-lg font-bold">Indore, Madhya Pradesh</p>
                 </div>
-              </motion.div>
+              </motion.div> */}
             </div>
           </div>
 

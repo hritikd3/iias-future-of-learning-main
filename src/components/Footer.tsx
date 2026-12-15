@@ -2,7 +2,7 @@
 
 import Link from "next/link"
 import Image from "next/image"
-import { Instagram, Phone, MapPin, Mail } from "lucide-react"
+import { Instagram, Mail } from "lucide-react"
 
 export function Footer() {
   return (
@@ -46,10 +46,10 @@ export function Footer() {
         <div>
           <h4 className="font-heading font-semibold mb-4 text-cyan-400">Contact</h4>
             <div className="space-y-4 text-sm text-muted-foreground">
-              <a href="tel:+918109531055" className="flex items-center gap-3 hover:text-cyan-400 transition-colors">
-                <Phone size={16} className="text-violet-400" />
+              {/* <a href="tel:+918109531055" className="flex items-center gap-3 hover:text-cyan-400 transition-colors"> */}
+                {/* <Phone size={16} className="text-violet-400" /> */}
                 {/* +91 8109531055 */}
-              </a>
+              {/* </a> */}
               <a href="https://www.instagram.com/iias_officials/" target="_blank" className="flex items-center gap-3 hover:text-cyan-400 transition-colors">
                 <Instagram size={16} className="text-violet-400" />
                 @iias_officials
@@ -58,10 +58,10 @@ export function Footer() {
                 <Mail size={16} className="text-violet-400" />
                 iiasofficials77@gmail.com
               </a>
-              <div className="flex items-center gap-3">
-                <MapPin size={16} className="text-violet-400" />
+              {/* <div className="flex items-center gap-3"> */}
+                {/* <MapPin size={16} className="text-violet-400" /> */}
                 {/* <span>Race Course Road, Indore</span> */}
-              </div>
+              {/* </div> */}
             </div>
         </div>
       </div>

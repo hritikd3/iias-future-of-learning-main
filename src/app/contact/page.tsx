@@ -3,19 +3,12 @@
 import { motion } from 'framer-motion'
 import { Navbar } from "@/components/Navbar"
 import { Footer } from "@/components/Footer"
-import { Phone, Mail, Instagram, MapPin, Send, Clock, MessageCircle,  CheckCircle2 } from "lucide-react"
+import { Mail, Instagram, Send, Clock, MessageCircle,  CheckCircle2 } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
 
 const contactInfo = [
-  {
-    icon: <Phone className="w-6 h-6" />,
-    title: "Call Us",
-    value: "",
-    href: "",
-    description: "Mon-Sat, 9AM-7PM"
-  },
   {
     icon: <Mail className="w-6 h-6" />,
     title: "Email Us",
@@ -29,13 +22,6 @@ const contactInfo = [
     value: "@iias_officials",
     href: "https://www.instagram.com/iias_officials/",
     description: "Follow us for updates"
-  },
-  {
-    icon: <MapPin className="w-6 h-6" />,
-    title: "Visit Us",
-    value: "Indore, MP",
-    href: "#",
-    description: "Madhya Pradesh, India"
   },
   {
     icon: <Clock className="w-6 h-6" />,
@@ -330,7 +316,7 @@ export default function ContactPage() {
                 ))}
               </div>
 
-              <motion.div
+              {/* <motion.div
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: 0.4 }}
@@ -347,7 +333,7 @@ export default function ContactPage() {
                     loading="lazy"
                   />
                 </div>
-              </motion.div>
+              </motion.div>  */}
             </motion.div>
           </div>
 
