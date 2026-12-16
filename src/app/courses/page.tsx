@@ -253,17 +253,7 @@ export default function CoursesPage() {
                             <Clock size={16} className="text-cyan-500" />
                             <span>{course.duration}</span>
                           </div>
-                          <div className="text-right">
-                            {course.originalPrice && (
-                              <span className="text-xs text-muted-foreground line-through decoration-red-500/50 block mb-0.5">
-                                {course.originalPrice}
-                              </span>
-                            )}
-                            <div className="flex items-center gap-1 font-bold text-white">
-                              <span className="text-lg">{course.price}</span>
-                              <span className="text-[10px] text-cyan-400">+ GST</span>
-                            </div>
-                          </div>
+                          <span className="text-muted-foreground">{course.mode}</span>
                         </div>
                         <Button className="w-full rounded-xl bg-white/5 hover:bg-cyan-500 hover:text-white border border-white/10 transition-all group-hover:border-cyan-500/50">
                           View Curriculum <ArrowRight size={16} className="ml-2" />

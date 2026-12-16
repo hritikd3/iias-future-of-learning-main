@@ -16,8 +16,6 @@ export const courses = [
     duration: "6 Months",
     mode: "Hybrid",
     level: "Advanced",
-    price: "₹39,999",
-    originalPrice: "₹49,999",
     highlights: [
       "Mastery of Python & SQL for Data Science",
       "Deep Learning & Neural Networks foundation",
@@ -68,8 +66,6 @@ export const courses = [
     duration: "6 Months",
     mode: "Hybrid",
     level: "Intermediate",
-    price: "₹27,999",
-    originalPrice: "₹42,999",
     highlights: [
       "Complete MERN Stack mastery",
       "Real-time application development",
@@ -118,8 +114,6 @@ export const courses = [
     duration: "6 Months",
     mode: "Hybrid",
     level: "Intermediate",
-    price: "₹35,999",
-    originalPrice: "₹45,000",
     highlights: [
       "Hands-on with Kali Linux & Metasploit",
       "Vulnerability Assessment & Penetration Testing (VAPT)",
@@ -169,8 +163,6 @@ export const courses = [
     duration: "6 Months",
     mode: "Hybrid",
     level: "Advanced",
-    price: "₹35,999",
-    originalPrice: "₹48,000",
     highlights: [
       "AWS Solutions Architect curriculum",
       "Containerization with Docker & Kubernetes",
@@ -220,8 +212,6 @@ export const courses = [
     duration: "5 Months",
     mode: "Hybrid",
     level: "Beginner",
-    price: "₹32,999",
-    originalPrice: "₹40,000",
     highlights: [
       "Advanced Excel for Business Analytics",
       "SQL for Data Extraction & Manipulation",
@@ -273,8 +263,6 @@ export const courses = [
   //   duration: "4 Months",
   //   mode: "Hybrid",
   //   level: "Beginner",
-  //   price: "₹28,000",
-  //   originalPrice: "₹35,000",
   //   highlights: [
   //     "Manual Testing Concepts & Agile/Scrum",
   //     "Automation with Selenium WebDriver & Java",
@@ -321,8 +309,6 @@ export const courses = [
     duration: "4 Months",
     mode: "Hybrid",
     level: "Beginner",
-    price: "₹27,999",
-    originalPrice: "₹34,999",
     highlights: [
       "Mastery of Figma & Adobe XD",
       "Design Thinking & User Research",
@@ -372,8 +358,6 @@ export const courses = [
     duration: "4 Months",
     mode: "Hybrid",
     level: "Beginner",
-    price: "₹25,999",
-    originalPrice: "₹32,999",
     highlights: [
       "SEO & Content Marketing",
       "Google Ads (Search, Display, Youtube)",
@@ -423,8 +407,6 @@ export const courses = [
     duration: "4 Months",
     mode: "Hybrid",
     level: "Advanced",
-    price: "₹34,999",
-    originalPrice: "₹45,000",
     highlights: [
       "Advanced Prompt Engineering techniques",
       "Building Applications with LLM APIs",
@@ -472,8 +454,6 @@ export const courses = [
     duration: "2 Months",
     mode: "Hybrid",
     level: "Beginner",
-    price: "₹11,999",
-    originalPrice: "₹14,999",
     highlights: [
       "Complete Python Syntax & Logic",
       "Data Structures & Algorithms Basics",
@@ -520,8 +500,6 @@ export const courses = [
     duration: "2 Months",
     mode: "Hybrid",
     level: "Beginner",
-    price: "₹11,999",
-    originalPrice: "₹14,999",
     highlights: [
       "Advanced Formulas (XLOOKUP, IF)",
       "Pivot Tables & Slicers",
@@ -567,8 +545,6 @@ export const courses = [
     duration: "3 Months",
     mode: "Hybrid",
     level: "Beginner",
-    price: "₹17,999",
-    originalPrice: "₹22,999",
     highlights: [
       "SQL Querying from scratch",
       "Data Modeling in Power BI",
@@ -613,8 +589,6 @@ export const courses = [
     duration: "3 Months",
     mode: "Offline/Hybrid",
     level: "Beginner",
-    price: "₹17,999",
-    originalPrice: "₹22,999",
     highlights: [
       "Adobe Premiere Pro Mastery",
       "After Effects Basics",
@@ -663,8 +637,6 @@ export const courses = [
   //   duration: "3 Months",
   //   mode: "Offline/Hybrid",
   //   level: "Beginner",
-  //   price: "₹21,999",
-  //   originalPrice: "₹27,999",
   //   highlights: [
   //     "Market Structure & Basics",
   //     "Technical Analysis (RSI, MACD)",
@@ -710,8 +682,6 @@ export const courses = [
     duration: "6 Months",
     mode: "Classroom/Hybrid",
     level: "Intermediate",
-    price: "₹36,999",
-    originalPrice: "₹42,000",
     highlights: [
       "Integrated 1 Month Internship",
       "Google & Meta Ads Mastery",
@@ -762,8 +732,6 @@ export const courses = [
     duration: "4 Months",
     mode: "Offline/Hybrid",
     level: "School Level",
-    price: "₹19,999",
-    originalPrice: "₹27,999",
     highlights: [
       "Python Programming from Basic to Advanced",
       "Excel & Data Analysis Skills",
@@ -811,8 +779,6 @@ export const courses = [
     duration: "4 Months",
     mode: "Offline/Hybrid",
     level: "School Level",
-    price: "₹19,999",
-    originalPrice: "₹32,000",
     highlights: [
       "Advanced Python (OOPs)",
       "Data Visualization with Seaborn",

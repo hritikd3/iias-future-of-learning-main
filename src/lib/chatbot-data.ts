@@ -36,7 +36,7 @@ export const chatbotData: Record<string, ChatNode> = {
     course_ds_ai: {
         message: "Master Python, SQL, Machine Learning, and Deep Learning with our 6-month Data Science program. Includes 100% placement assistance and high-paying roles!",
         options: [
-            { label: "View Details & Pricing", link: "/courses/data-science-ai" },
+            { label: "View Details", link: "/courses/data-science-ai" },
             { label: "Check Course Highlights", next: "ds_highlights" },
             { label: "Enroll Now", link: "https://forms.gle/kHCorJ79BidEsLk48", external: true },
             { label: "Go Back", next: "courses_menu" },
@@ -52,7 +52,7 @@ export const chatbotData: Record<string, ChatNode> = {
     course_genai: {
         message: "Get ahead in the AI revolution! Our Advanced GenAI course covers LLMs, Prompt Engineering, and building AI Agents.",
         options: [
-            { label: "View Details & Price", link: "/courses/generative-ai-advanced" },
+            { label: "View Details", link: "/courses/generative-ai-advanced" },
             { label: "Course Roadmap", next: "courses_menu" },
         ],
     },
@@ -67,21 +67,21 @@ export const chatbotData: Record<string, ChatNode> = {
     fsd_highlights: {
         message: "FSD (MERN) Highlights:\n• Complete MERN stack mastery\n• DevOps: Docker & AWS basics\n• Real-world Portfolio projects\n• Interview prep & Portfolio building",
         options: [
-            { label: "View Detailed Fee", link: "/courses/full-stack-web-development" },
+            { label: "View Course Details", link: "/courses/full-stack-web-development" },
             { label: "Go Back", next: "courses_menu" },
         ],
     },
     course_cyber: {
         message: "Master Offensive and Defensive Security. Prepare for CEH/CompTIA with our hands-on Ethical Hacking program.",
         options: [
-            { label: "View Details & Price", link: "/courses/cyber-security-ethical-hacking" },
+            { label: "View Details", link: "/courses/cyber-security-ethical-hacking" },
             { label: "Go Back", next: "courses_menu" },
         ],
     },
     admission_payment: {
         message: "Our admission process is simple! You can pay via UPI, Net Banking, or Credit/Debit cards. \n\nWe also offer 0% EMI options for most courses.",
         options: [
-            { label: "Check Fee Structure", link: "/courses" },
+            { label: "Explore Courses", link: "/courses" },
             { label: "Scholarship Enquiries", next: "contact_admin" },
             { label: "Go Back", next: "start" },
         ],
